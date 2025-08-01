@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+
+.header_ul{
+  display: flex;
+}
+
+li {
+  list-style: none;
+}

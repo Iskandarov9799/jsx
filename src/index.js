@@ -2,12 +2,23 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
+import App2 from './App2';
+import Counter from './state';
+import Tugma from './tugma';
+import InputForm from './form';
+
 import reportWebVitals from './reportWebVitals';
+
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <App />
+    <Counter />
+    <Tugma />
+    <InputForm />
+
   </React.StrictMode>
 );
 
